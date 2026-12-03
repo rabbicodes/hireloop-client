@@ -29,6 +29,7 @@ export default function SignUpPage() {
     setError(null)
 
     const formData = new FormData(event.currentTarget)
+    
     const password = String(formData.get("password") ?? "")
     const confirmPassword = String(formData.get("confirm-password") ?? "")
 
